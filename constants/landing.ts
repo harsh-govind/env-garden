@@ -1,4 +1,4 @@
-import { APP_REPOSITORY_URL } from "@/constants/app";
+import { APP_REPOSITORY_URL, BUY_ME_A_COFFEE_URL } from "@/constants/app";
 import { CLI_DOCS_PATH, SIGN_IN_PATH } from "@/constants/routes";
 import type {
     LandingFaq,
@@ -127,4 +127,5 @@ export const LANDING_FOOTER_PROJECT_LINKS: LandingLink[] = [
     { label: "GitHub", href: APP_REPOSITORY_URL },
     { label: "Sign in", href: SIGN_IN_PATH, isInternal: true },
     { label: "FAQ", href: "#faq" },
+    { label: "Buy me a coffee", href: BUY_ME_A_COFFEE_URL },
 ];
